@@ -1,16 +1,26 @@
-<<<<<<< HEAD
 # React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
 # Weather-App-using-react
->>>>>>> 1a89b224bd59f2d159ad972885bde35df567ac29
+weather/
+│── public/
+│   └── index.html
+│
+│── src/
+│   ├── components/   # React components
+│   ├── App.js        # Main app logic
+│   ├── App.css       # Styles
+│   └── index.js      # Entry point
+│
+│── .env              # API Key (not pushed to GitHub)
+│── package.json      # Dependencies and scripts
+│── README.md         # Documentation
+
+---
+🛠️ Built With
+React
+OpenWeatherMap API
+VS Code
+
+---
+⚡ Pro Tip: Don’t forget to add `.env` to your `.gitignore` so your API key is not exposed on GitHub.  
+
+
