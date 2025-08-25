@@ -1,19 +1,5 @@
 # React + Vite
 # Weather-App-using-react
-weather/
-│── public/
-│   └── index.html
-│
-│── src/
-│   ├── components/   # React components
-│   ├── App.js        # Main app logic
-│   ├── App.css       # Styles
-│   └── index.js      # Entry point
-│
-│── .env              # API Key (not pushed to GitHub)
-│── package.json      # Dependencies and scripts
-│── README.md         # Documentation
-
 ---
 🛠️ Built With
 React
